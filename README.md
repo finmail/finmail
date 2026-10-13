@@ -1,10 +1,12 @@
 # Finmail
 
-**Finmail®** is a US-hosted second mailbox — `you@finmail.com` — for investing, banking, and tax.
+**Finmail® — Dedicated Financial Email**
 
-Keep your current inbox. Mail is independently hosted IMAP in Virginia, not a Gmail overlay, and not a second Gmail on the same Google account. It is not a cryptocurrency payment mailbox.
+Dedicated financial email for mergers, financing, and advisory work. Your existing mailbox continues to receive day-to-day mail. Use this dedicated address for confidential matters.
 
-Professional is self-serve at **$29/month** with a 14-day trial (card required). Own-domain Team is a separate path.
+Mail is independently hosted IMAP in Virginia. The mailbox does not send or receive payments.
+
+Classic is **$15/month**. Executive Inbox is **$29/month**. Each plan is one person and one domain. Payment is charged at signup. Enterprise is a separate contract for several people on one domain.
 
 Operated by **Finmail Limited** (Hong Kong).
 
