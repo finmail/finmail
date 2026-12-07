@@ -1,18 +1,20 @@
 # Finmail
 
-**Finmail® — Dedicated Financial Email**
+**Finmail® — Dedicated Financial Workspace**
 
-Dedicated financial email for mergers, financing, and advisory work. Your existing mailbox continues to receive day-to-day mail. Use this dedicated address for confidential matters.
+Finmail is a transaction-first financial workspace for deals and confidential matters.
 
-Mail is independently hosted IMAP in Virginia. The mailbox does not send or receive payments.
+Each transaction keeps its dedicated address, participants, correspondence, document versions, approvals, decisions, and next actions together. Transactions is the default workspace. Mail remains available for the Finmail inbox, folders, composing, and attachments.
 
-Classic is **$15/month**. Executive Inbox is **$29/month**. Each plan is one person and one domain. Payment is charged at signup. Enterprise is a separate contract for several people on one domain.
+Finmail is not a payment rail, escrow service, e-signature product, or end-to-end-encrypted mailbox.
 
 Operated by **Finmail Limited** (Hong Kong).
 
 ## Official links
 
 - Website: [https://www.finmail.com](https://www.finmail.com)
+- Transactions Announcement: [https://www.finmail.com/en/news/finmail-introduces-transactions](https://www.finmail.com/en/news/finmail-introduces-transactions)
+- Transactions Documentation: [https://www.finmail.com/en/docs](https://www.finmail.com/en/docs)
 - Pricing: [https://www.finmail.com/en/pricing](https://www.finmail.com/en/pricing)
 - Security Trust Center: [https://www.finmail.com/en/security](https://www.finmail.com/en/security)
 - News: [https://www.finmail.com/en/news](https://www.finmail.com/en/news)
