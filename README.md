@@ -13,8 +13,8 @@ Operated by **Finmail Limited** (Hong Kong).
 ## Official links
 
 - Website: [https://www.finmail.com](https://www.finmail.com)
-- Transactions Announcement: [https://www.finmail.com/en/docs/workspace/transactions-and-matters](https://www.finmail.com/en/docs/workspace/transactions-and-matters)
-- Transactions Documentation: [https://www.finmail.com/en/docs](https://www.finmail.com/en/docs)
+- Transactions Announcement: [https://www.finmail.com/en/news/finmail-introduces-transactions](https://www.finmail.com/en/news/finmail-introduces-transactions)
+- Transactions Documentation: [https://www.finmail.com/en/docs/workspace/transactions-and-matters](https://www.finmail.com/en/docs/workspace/transactions-and-matters)
 - Pricing: [https://www.finmail.com/en/pricing](https://www.finmail.com/en/pricing)
 - Security Trust Center: [https://www.finmail.com/en/security](https://www.finmail.com/en/security)
 - News: [https://www.finmail.com/en/news](https://www.finmail.com/en/news)
