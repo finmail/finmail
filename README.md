@@ -20,6 +20,7 @@ Operated by **Finmail Limited** (Hong Kong).
 - News: [https://www.finmail.com/en/news](https://www.finmail.com/en/news)
 - LinkedIn: [https://www.linkedin.com/company/finmail](https://www.linkedin.com/company/finmail)
 - X: [https://x.com/finmail365](https://x.com/finmail365)
+- Facebook: [https://www.facebook.com/finmail](https://www.facebook.com/finmail)
 - Google Play: [https://play.google.com/store/apps/details?id=com.finmail.android](https://play.google.com/store/apps/details?id=com.finmail.android)
 
 Support: [support@finmail.com](mailto:support@finmail.com)
